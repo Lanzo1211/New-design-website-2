@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern UI Design</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Nexus<span>UI</span></a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#projects">Projects</a>
+        <button id="theme-toggle" class="btn-outline" aria-label="Toggle Theme">
+          🌙 Dark Mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Clean &bull; Responsive &bull; Fast</span>
+      <h1>Build Modern Web Interfaces With Pure Code</h1>
+      <p>
+        A lightweight, responsive design system crafted with semantic HTML,
+        modern CSS Grid, and vanilla JavaScript.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">Explore Components</a>
+        <button id="notify-btn" class="btn-secondary">Trigger Alert</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Card Grid -->
+  <main id="projects" class="container section">
+    <div class="section-header">
+      <h2>Featured Cards</h2>
+      <div class="filter-group" id="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="dev">Development</button>
+      </div>
+    </div>
+
+    <div class="card-grid" id="card-grid">
+      <article class="card" data-category="design">
+        <div class="card-tag">Design</div>
+        <h3>Glassmorphism UI</h3>
+        <p>Subtle translucent backgrounds paired with crisp borders and depth.</p>
+        <a href="#" class="card-link">View Details &rarr;</a>
+      </article>
+
+      <article class="card" data-category="dev">
+        <div class="card-tag">Development</div>
+        <h3>Zero-Dependency JS</h3>
+        <p>Fast DOM manipulation and state handling without heavy libraries.</p>
+        <a href="#" class="card-link">View Details &rarr;</a>
+      </article>
+
+      <article class="card" data-category="design">
+        <div class="card-tag">Design</div>
+        <h3>Adaptive Dark Mode</h3>
+        <p>CSS custom properties that switch themes smoothly in real time.</p>
+        <a href="#" class="card-link">View Details &rarr;</a>
+      </article>
+
+      <article class="card" data-category="dev">
+        <div class="card-tag">Development</div>
+        <h3>Fluid Grid System</h3>
+        <p>Auto-fitting responsive cards that adapt to any screen resolution.</p>
+        <a href="#" class="card-link">View Details &rarr;</a>
+      </article>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    Action completed successfully!
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
