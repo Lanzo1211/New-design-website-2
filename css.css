@@ -1,4 +1,4 @@
-/* Theme Variables */
+
 :root {
   --bg-color: #f8fafc;
   --surface-color: #ffffff;
@@ -23,7 +23,6 @@
   --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
 }
 
-/* Reset & Base */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -47,7 +46,7 @@ body {
   margin: 0 auto;
 }
 
-/* Navbar */
+
 .navbar {
   position: sticky;
   top: 0;
