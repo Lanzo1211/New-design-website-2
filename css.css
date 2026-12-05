@@ -91,7 +91,6 @@ body {
   color: var(--accent);
 }
 
-/* Buttons */
 button,
 .btn-primary {
   font: inherit;
@@ -169,7 +168,6 @@ button,
   flex-wrap: wrap;
 }
 
-/* Section & Filters */
 .section {
   padding: 3rem 0 5rem;
 }
@@ -254,7 +252,6 @@ button,
   font-size: 0.95rem;
 }
 
-/* Toast Notification */
 .toast {
   position: fixed;
   bottom: 1.5rem;
