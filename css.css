@@ -127,7 +127,7 @@ button,
   color: var(--accent);
 }
 
-/* Hero */
+
 .hero {
   padding: 5rem 0 4rem;
   text-align: center;
@@ -201,7 +201,6 @@ button,
   border-color: var(--accent);
 }
 
-/* Responsive Card Grid */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
