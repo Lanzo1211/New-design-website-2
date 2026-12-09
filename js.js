@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const notifyBtn = document.getElementById("notify-btn");
   const toast = document.getElementById("toast");
 
-  // 1. Dark / Light Theme Toggle with localStorage persistence
   const savedTheme = localStorage.getItem("theme") || "light";
   applyTheme(savedTheme);
 
@@ -22,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
     themeToggle.textContent = theme === "light" ? "🌙 Dark Mode" : "☀️ Light Mode";
   }
 
-  // 2. Category Filtering
+ 
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
       filterButtons.forEach((b) => b.classList.remove("active"));
@@ -38,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 3. Toast Notification Trigger
+  
   let toastTimeout;
   notifyBtn.addEventListener("click", () => {
     toast.classList.add("show");
