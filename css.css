@@ -152,7 +152,8 @@ button,
   font-size: clamp(2rem, 4vw, 3.2rem);
   line-height: 1.15;
   margin-bottom: 1rem;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01
+    em;
 }
 
 .hero p {
@@ -250,6 +251,7 @@ button,
   color: var(--accent);
   font-size: 0.95rem;
 }
+
 
 .toast {
   position: fixed;
